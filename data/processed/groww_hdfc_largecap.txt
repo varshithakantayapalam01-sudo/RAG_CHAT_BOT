@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
 Scheme: HDFC Large Cap Fund – Direct Growth
 Category: Large-Cap
-Downloaded: 2026-11-28T13:47:35.380162+00:00
+Downloaded: 2026-11-29T13:54:51.282827+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -30,7 +30,7 @@ NAV DETAILS
 
 COSTS & FEES
 ----------------------------------------
-  Expense Ratio:    0.98
+  Expense Ratio:    0.99
   Exit Load:        Exit load of 1% if redeemed within 1 year
   Stamp Duty:       0.005% (from July 1st, 2020)
 
@@ -67,26 +67,26 @@ LUMPSUM RETURNS
   return7y: 145.21%
   return10y: 253.9%
   return_since_created: 460.73%
-  cat_return3m: 4.09%
-  cat_return6m: 6.92%
-  cat_return1y: 1.48%
-  cat_return3y: 41.22%
-  cat_return5y: 66.69%
-  cat_return10y: 252.34%
-  cat_return_since_launch: 200.46%
+  cat_return3m: 4.02%
+  cat_return6m: 6.74%
+  cat_return1y: 1.36%
+  cat_return3y: 41.04%
+  cat_return5y: 66.47%
+  cat_return10y: 251.84%
+  cat_return_since_launch: 200.08%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 77.65%
-  return6m: 31.51%
-  return9m: 22.23%
-  return1y: 13.54%
-  return2y: 7.46%
-  return3y: 6.15%
-  return4y: 9.36%
-  return5y: 11.01%
-  return10y: 13.32%
-  return_since_created: 13.36%
+  return3m: 65.08%
+  return6m: 26.67%
+  return9m: 19.17%
+  return1y: 11.39%
+  return2y: 6.42%
+  return3y: 5.47%
+  return4y: 8.85%
+  return5y: 10.59%
+  return10y: 13.12%
+  return_since_created: 13.23%
 
 TOP HOLDINGS
 ----------------------------------------

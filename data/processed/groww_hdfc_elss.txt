@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
 Scheme: HDFC ELSS Tax Saver Fund – Direct Plan Growth
 Category: ELSS (Tax Saving)
-Downloaded: 2026-11-28T13:47:35.380162+00:00
+Downloaded: 2026-11-29T13:54:51.282827+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -67,26 +67,26 @@ LUMPSUM RETURNS
   return7y: 191.76%
   return10y: 278.56%
   return_since_created: 539.87%
-  cat_return3m: 2.43%
-  cat_return6m: 7.04%
-  cat_return1y: 3.51%
-  cat_return3y: 43.8%
-  cat_return5y: 81.21%
-  cat_return10y: 299.44%
-  cat_return_since_launch: 379.72%
+  cat_return3m: 2.38%
+  cat_return6m: 6.93%
+  cat_return1y: 3.45%
+  cat_return3y: 43.68%
+  cat_return5y: 81.05%
+  cat_return10y: 299.04%
+  cat_return_since_launch: 379.29%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 83.56%
-  return6m: 35.33%
-  return9m: 24.07%
-  return1y: 14.2%
-  return2y: 7.74%
-  return3y: 7.87%
-  return4y: 12.32%
-  return5y: 14.21%
-  return10y: 15.35%
-  return_since_created: 14.69%
+  return3m: 70.12%
+  return6m: 30.17%
+  return9m: 20.86%
+  return1y: 11.97%
+  return2y: 6.67%
+  return3y: 7.16%
+  return4y: 11.77%
+  return5y: 13.78%
+  return10y: 15.15%
+  return_since_created: 14.55%
 
 TOP HOLDINGS
 ----------------------------------------

@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
 Scheme: HDFC Equity Fund – Direct Growth
 Category: Multi-Cap / Flexi-Cap
-Downloaded: 2026-11-28T13:47:35.380162+00:00
+Downloaded: 2026-11-29T13:54:51.282827+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -68,26 +68,26 @@ LUMPSUM RETURNS
   return7y: 239.87%
   return10y: 388.25%
   return_since_created: 711.91%
-  cat_return3m: 1.77%
-  cat_return6m: 7.51%
-  cat_return1y: 4.55%
-  cat_return3y: 46.17%
-  cat_return5y: 80.02%
-  cat_return10y: 295.2%
-  cat_return_since_launch: 188.36%
+  cat_return3m: 1.72%
+  cat_return6m: 7.38%
+  cat_return1y: 4.49%
+  cat_return3y: 46.07%
+  cat_return5y: 79.9%
+  cat_return10y: 294.94%
+  cat_return_since_launch: 188.17%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 83.61%
-  return6m: 39.63%
-  return9m: 29.62%
-  return1y: 19.99%
-  return2y: 12.59%
-  return3y: 12.11%
-  return4y: 15.66%
-  return5y: 17.21%
-  return10y: 18.22%
-  return_since_created: 17.18%
+  return3m: 72.92%
+  return6m: 35.46%
+  return9m: 27.01%
+  return1y: 18.18%
+  return2y: 11.74%
+  return3y: 11.55%
+  return4y: 15.24%
+  return5y: 16.87%
+  return10y: 18.07%
+  return_since_created: 17.08%
 
 TOP HOLDINGS
 ----------------------------------------
