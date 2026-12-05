@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
 Scheme: HDFC Large Cap Fund – Direct Growth
 Category: Large-Cap
-Downloaded: 2026-12-04T05:41:09.507628+00:00
+Downloaded: 2026-12-05T13:57:21.732399+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -25,12 +25,12 @@ DESCRIPTION
 
 NAV DETAILS
 ----------------------------------------
-  Current NAV:      1286.73
-  NAV Date:         03-Dec-2026
+  Current NAV:      1286.988
+  NAV Date:         04-Dec-2026
 
 COSTS & FEES
 ----------------------------------------
-  Expense Ratio:    0.98
+  Expense Ratio:    1.0
   Exit Load:        Exit load of 1% if redeemed within 1 year
   Stamp Duty:       0.005% (from July 1st, 2020)
 
@@ -53,38 +53,38 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: -0.07%
-  return1w: -0.76%
-  return1m: 7.45%
-  return3m: 4.49%
-  return6m: 10.55%
-  return9m: 3.59%
-  return1y: 1.31%
-  return2y: 5.85%
-  return3y: 31.47%
-  return4y: 56.2%
-  return5y: 79.89%
-  return7y: 148.66%
-  return10y: 257.85%
-  return_since_created: 462.03%
-  cat_return3m: 5.69%
-  cat_return6m: 9.69%
-  cat_return1y: 2.71%
-  cat_return3y: 37.8%
-  cat_return5y: 66.02%
-  cat_return10y: 254.79%
-  cat_return_since_launch: 201.3%
+  return1d: 0.02%
+  return1w: 0.25%
+  return1m: 6.62%
+  return3m: 4.76%
+  return6m: 10.35%
+  return9m: 5.25%
+  return1y: 1.24%
+  return2y: 5.68%
+  return3y: 28.92%
+  return4y: 56.23%
+  return5y: 79.93%
+  return7y: 147.22%
+  return10y: 257.92%
+  return_since_created: 462.14%
+  cat_return3m: 5.79%
+  cat_return6m: 9.74%
+  cat_return1y: 2.67%
+  cat_return3y: 35.36%
+  cat_return5y: 66.25%
+  cat_return10y: 255.34%
+  cat_return_since_launch: 201.72%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 106.82%
-  return6m: 26.46%
-  return9m: 22.43%
-  return1y: 13.39%
+  return3m: 102.91%
+  return6m: 26.21%
+  return9m: 22.31%
+  return1y: 13.35%
   return2y: 6.81%
   return3y: 5.3%
   return4y: 8.75%
-  return5y: 10.54%
+  return5y: 10.53%
   return10y: 13.12%
   return_since_created: 13.23%
 
