@@ -302,8 +302,8 @@
     },
     {
       "type": "RANK_WITHIN_CATEGORY",
-      "stat_1y": 23,
-      "stat_3y": 7,
+      "stat_1y": 24,
+      "stat_3y": 8,
       "stat_5y": 1,
       "stat_all": null,
       "title": "Rank Within Category"
