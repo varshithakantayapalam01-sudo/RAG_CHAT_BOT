@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
 Scheme: HDFC ELSS Tax Saver Fund – Direct Plan Growth
 Category: ELSS (Tax Saving)
-Downloaded: 2026-12-08T16:06:53.561865+00:00
+Downloaded: 2026-12-09T18:36:58.133708+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -25,8 +25,8 @@ DESCRIPTION
 
 NAV DETAILS
 ----------------------------------------
-  Current NAV:      1602.616
-  NAV Date:         07-Dec-2026
+  Current NAV:      1607.831
+  NAV Date:         09-Dec-2026
 
 COSTS & FEES
 ----------------------------------------
@@ -53,39 +53,39 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: 0.73%
-  return1w: -0.21%
-  return1m: 4.3%
-  return3m: 7.88%
-  return6m: 12.79%
-  return9m: 7.58%
-  return1y: 0.98%
-  return2y: 9.03%
-  return3y: 42.25%
-  return4y: 80.03%
-  return5y: 107.4%
-  return7y: 203.04%
-  return10y: 283.97%
-  return_since_created: 550.38%
-  cat_return3m: 4.81%
-  cat_return6m: 10.21%
-  cat_return1y: 5.37%
-  cat_return3y: 38.54%
-  cat_return5y: 82.08%
-  cat_return10y: 308.9%
-  cat_return_since_launch: 384.71%
+  return1d: 0.08%
+  return1w: 0.35%
+  return1m: 4.38%
+  return3m: 8.49%
+  return6m: 13.7%
+  return9m: 7.66%
+  return1y: 1.99%
+  return2y: 9.11%
+  return3y: 41.39%
+  return4y: 79.33%
+  return5y: 104.19%
+  return7y: 203.27%
+  return10y: 278.17%
+  return_since_created: 550.87%
+  cat_return3m: 5.16%
+  cat_return6m: 11.63%
+  cat_return1y: 6.77%
+  cat_return3y: 38.71%
+  cat_return5y: 79.64%
+  cat_return10y: 303.75%
+  cat_return_since_launch: 385.4%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 121.59%
-  return6m: 37.12%
-  return9m: 28.52%
-  return1y: 17.19%
-  return2y: 8.39%
-  return3y: 7.77%
-  return4y: 12.29%
-  return5y: 14.24%
-  return10y: 15.41%
+  return3m: 118.6%
+  return6m: 37.05%
+  return9m: 28.54%
+  return1y: 17.26%
+  return2y: 8.45%
+  return3y: 7.81%
+  return4y: 12.32%
+  return5y: 14.25%
+  return10y: 15.42%
   return_since_created: 14.71%
 
 TOP HOLDINGS
@@ -104,4 +104,4 @@ TOP HOLDINGS
 FUND MANAGER DETAILS
 ----------------------------------------
    (Exp: Prior to joining HDFC Asset Management Company Limited, he has worked with Nippon India Mutual Fund, and HDFC AMC. He worked with multiple roles at HDFC MF.)
-   (Exp: Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells)
+   (Exp: Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.)
