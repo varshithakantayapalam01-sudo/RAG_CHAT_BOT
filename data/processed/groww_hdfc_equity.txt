@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
 Scheme: HDFC Equity Fund – Direct Growth
 Category: Multi-Cap / Flexi-Cap
-Downloaded: 2026-12-09T18:36:58.133708+00:00
+Downloaded: 2026-12-10T20:27:43.387193+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -25,8 +25,8 @@ DESCRIPTION
 
 NAV DETAILS
 ----------------------------------------
-  Current NAV:      2467.368
-  NAV Date:         09-Dec-2026
+  Current NAV:      2450.083
+  NAV Date:         10-Dec-2026
 
 COSTS & FEES
 ----------------------------------------
@@ -37,7 +37,7 @@ COSTS & FEES
 
 FUND SIZE
 ----------------------------------------
-  AUM:              110,441.27 Cr
+  AUM:              124,983.04 Cr
   Turnover:         29%
 
 MINIMUM INVESTMENT
@@ -54,53 +54,53 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: 0.03%
-  return1w: 0.66%
-  return1m: 5.19%
-  return3m: 8.7%
-  return6m: 16.83%
-  return9m: 12.62%
-  return1y: 8.62%
-  return2y: 17.73%
-  return3y: 55.11%
-  return4y: 93.44%
-  return5y: 133.28%
-  return7y: 255.74%
-  return10y: 388.54%
-  return_since_created: 727.67%
-  cat_return3m: 4.61%
-  cat_return6m: 12.36%
-  cat_return1y: 8.34%
-  cat_return3y: 41.21%
-  cat_return5y: 78.59%
-  cat_return10y: 294.54%
-  cat_return_since_launch: 192.57%
+  return1d: 0.42%
+  return1w: 1.71%
+  return1m: 5.18%
+  return3m: 9.9%
+  return6m: 16.33%
+  return9m: 15.42%
+  return1y: 9.36%
+  return2y: 18.46%
+  return3y: 55.75%
+  return4y: 95.71%
+  return5y: 133.04%
+  return7y: 256.97%
+  return10y: 387.36%
+  return_since_created: 731.11%
+  cat_return3m: 5.37%
+  cat_return6m: 11.46%
+  cat_return1y: 8.39%
+  cat_return3y: 41.49%
+  cat_return5y: 78.48%
+  cat_return10y: 294.62%
+  cat_return_since_launch: 192.95%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 125.45%
-  return6m: 42.66%
-  return9m: 35.2%
-  return1y: 23.81%
-  return2y: 13.78%
-  return3y: 12.34%
-  return4y: 15.92%
-  return5y: 17.4%
-  return10y: 18.36%
-  return_since_created: 17.26%
+  return3m: 129.49%
+  return6m: 44.59%
+  return9m: 36.42%
+  return1y: 24.7%
+  return2y: 14.2%
+  return3y: 12.62%
+  return4y: 16.11%
+  return5y: 17.56%
+  return10y: 18.43%
+  return_since_created: 17.31%
 
 TOP HOLDINGS
 ----------------------------------------
-   1. ICICI Bank Ltd (Financial) - 9.28%
-   2. HDFC Bank Ltd (Financial) - 5.79%
-   3. Axis Bank Ltd (Financial) - 5.55%
-   4. State Bank of India (Financial) - 3.88%
-   5. Zomato Ltd (Technology) - 3.76%
-   6. Kotak Mahindra Bank Ltd (Financial) - 3.75%
-   7. SBI Life Insurance Company Ltd (Financial) - 3.13%
-   8. Larsen & Toubro Ltd (Industrials) - 3.11%
-   9. Bharti Airtel Ltd (Technology) - 3.07%
-  10. Interglobe Aviation Ltd (Industrials) - 2.88%
+   1. ICICI Bank Ltd (Financial) - 9.64%
+   2. HDFC Bank Ltd (Financial) - 6.71%
+   3. Axis Bank Ltd (Financial) - 5.51%
+   4. State Bank of India (Financial) - 4.06%
+   5. Kotak Mahindra Bank Ltd (Financial) - 3.61%
+   6. Zomato Ltd (Technology) - 3.6%
+   7. SBI Life Insurance Company Ltd (Financial) - 3.14%
+   8. Interglobe Aviation Ltd (Industrials) - 3.03%
+   9. Larsen & Toubro Ltd (Industrials) - 2.98%
+  10. Bharti Airtel Ltd (Technology) - 2.95%
 
 FUND MANAGER DETAILS
 ----------------------------------------

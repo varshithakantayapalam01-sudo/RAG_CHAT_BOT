@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
 Scheme: HDFC Mid-Cap Fund – Direct Growth
 Category: Mid-Cap
-Downloaded: 2026-12-09T18:36:58.133708+00:00
+Downloaded: 2026-12-10T20:27:43.387193+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -25,8 +25,8 @@ DESCRIPTION
 
 NAV DETAILS
 ----------------------------------------
-  Current NAV:      234.93
-  NAV Date:         09-Dec-2026
+  Current NAV:      232.817
+  NAV Date:         10-Dec-2026
 
 COSTS & FEES
 ----------------------------------------
@@ -36,7 +36,7 @@ COSTS & FEES
 
 FUND SIZE
 ----------------------------------------
-  AUM:              100,687.07 Cr
+  AUM:              109,847.79 Cr
   Turnover:         13%
 
 MINIMUM INVESTMENT
@@ -53,53 +53,53 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: 0.37%
-  return1w: 0.34%
-  return1m: 3.7%
-  return3m: 0.28%
-  return6m: 7.52%
-  return9m: 8.9%
-  return1y: 5.83%
-  return2y: 10.77%
-  return3y: 49.72%
-  return4y: 106.03%
-  return5y: 137.32%
-  return7y: 321.06%
-  return10y: 421.42%
-  return_since_created: 1146.88%
-  cat_return3m: 0.33%
-  cat_return6m: 7.99%
-  cat_return1y: 9.1%
-  cat_return3y: 49.07%
-  cat_return5y: 106.65%
-  cat_return10y: 397.76%
-  cat_return_since_launch: 352.67%
+  return1d: 0.23%
+  return1w: 1.51%
+  return1m: 3.45%
+  return3m: 1.15%
+  return6m: 6.59%
+  return9m: 11.37%
+  return1y: 5.56%
+  return2y: 10.52%
+  return3y: 50.06%
+  return4y: 108.53%
+  return5y: 137.03%
+  return7y: 322.32%
+  return10y: 421.02%
+  return_since_created: 1149.69%
+  cat_return3m: 0.77%
+  cat_return6m: 6.71%
+  cat_return1y: 8.7%
+  cat_return3y: 49.2%
+  cat_return5y: 106.17%
+  cat_return10y: 396.87%
+  cat_return_since_launch: 353.03%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 58.84%
-  return6m: 12.25%
-  return9m: 15.07%
-  return1y: 11.35%
-  return2y: 9.88%
-  return3y: 9.47%
-  return4y: 14.76%
-  return5y: 17.44%
-  return10y: 19.38%
-  return_since_created: 19.36%
+  return3m: 60.32%
+  return6m: 13.2%
+  return9m: 15.67%
+  return1y: 11.8%
+  return2y: 10.09%
+  return3y: 9.61%
+  return4y: 14.86%
+  return5y: 17.52%
+  return10y: 19.41%
+  return_since_created: 19.38%
 
 TOP HOLDINGS
 ----------------------------------------
-   1. Repo (Unspecified) - 7.02%
-   2. The Federal Bank Ltd (Financial) - 4.31%
-   3. Ipca Laboratories Ltd (Healthcare) - 3.47%
-   4. AU Small Finance Bank Ltd (Financial) - 3.47%
-   5. Indian Bank (Financial) - 3.17%
-   6. Coforge Ltd (Technology) - 3.17%
-   7. Max Financial Services Ltd (Financial) - 3.11%
-   8. Glenmark Pharmaceuticals Ltd (Healthcare) - 3.06%
-   9. Balkrishna Industries Ltd (Consumer Discretionary) - 2.95%
-  10. Marico Ltd (Consumer Staples) - 2.54%
+   1. Repo (Unspecified) - 6.04%
+   2. The Federal Bank Ltd (Financial) - 4.39%
+   3. AU Small Finance Bank Ltd (Financial) - 3.76%
+   4. Max Financial Services Ltd (Financial) - 3.4%
+   5. Glenmark Pharmaceuticals Ltd (Healthcare) - 3.39%
+   6. Indian Bank (Financial) - 3.22%
+   7. Balkrishna Industries Ltd (Consumer Discretionary) - 3.16%
+   8. Coforge Ltd (Technology) - 2.99%
+   9. Ipca Laboratories Ltd (Healthcare) - 2.9%
+  10. Marico Ltd (Consumer Staples) - 2.66%
 
 FUND MANAGER DETAILS
 ----------------------------------------

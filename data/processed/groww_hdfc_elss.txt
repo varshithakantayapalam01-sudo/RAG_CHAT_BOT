@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
 Scheme: HDFC ELSS Tax Saver Fund – Direct Plan Growth
 Category: ELSS (Tax Saving)
-Downloaded: 2026-12-09T18:36:58.133708+00:00
+Downloaded: 2026-12-10T20:27:43.387193+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -25,8 +25,8 @@ DESCRIPTION
 
 NAV DETAILS
 ----------------------------------------
-  Current NAV:      1607.831
-  NAV Date:         09-Dec-2026
+  Current NAV:      1594.821
+  NAV Date:         10-Dec-2026
 
 COSTS & FEES
 ----------------------------------------
@@ -36,7 +36,7 @@ COSTS & FEES
 
 FUND SIZE
 ----------------------------------------
-  AUM:              15,108.43 Cr
+  AUM:              16,845.53 Cr
   Turnover:         32%
 
 MINIMUM INVESTMENT
@@ -53,53 +53,53 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: 0.08%
-  return1w: 0.35%
-  return1m: 4.38%
-  return3m: 8.49%
-  return6m: 13.7%
-  return9m: 7.66%
-  return1y: 1.99%
-  return2y: 9.11%
-  return3y: 41.39%
-  return4y: 79.33%
-  return5y: 104.19%
-  return7y: 203.27%
-  return10y: 278.17%
-  return_since_created: 550.87%
-  cat_return3m: 5.16%
-  cat_return6m: 11.63%
-  cat_return1y: 6.77%
-  cat_return3y: 38.71%
-  cat_return5y: 79.64%
-  cat_return10y: 303.75%
-  cat_return_since_launch: 385.4%
+  return1d: 0.25%
+  return1w: 1.35%
+  return1m: 4.58%
+  return3m: 9.65%
+  return6m: 13.12%
+  return9m: 10.28%
+  return1y: 2.59%
+  return2y: 9.43%
+  return3y: 41.74%
+  return4y: 80.91%
+  return5y: 104.85%
+  return7y: 203.64%
+  return10y: 277.42%
+  return_since_created: 552.49%
+  cat_return3m: 5.93%
+  cat_return6m: 10.8%
+  cat_return1y: 6.8%
+  cat_return3y: 38.84%
+  cat_return5y: 79.42%
+  cat_return10y: 303.41%
+  cat_return_since_launch: 385.77%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 118.6%
-  return6m: 37.05%
-  return9m: 28.54%
-  return1y: 17.26%
-  return2y: 8.45%
-  return3y: 7.81%
-  return4y: 12.32%
-  return5y: 14.25%
-  return10y: 15.42%
-  return_since_created: 14.71%
+  return3m: 119.32%
+  return6m: 38.01%
+  return9m: 29.18%
+  return1y: 17.75%
+  return2y: 8.69%
+  return3y: 7.97%
+  return4y: 12.43%
+  return5y: 14.34%
+  return10y: 15.46%
+  return_since_created: 14.74%
 
 TOP HOLDINGS
 ----------------------------------------
-   1. ICICI Bank Ltd (Financial) - 9.48%
-   2. HDFC Bank Ltd (Financial) - 7.61%
-   3. Axis Bank Ltd (Financial) - 6.44%
-   4. Kotak Mahindra Bank Ltd (Financial) - 5.35%
-   5. Bharti Airtel Ltd (Technology) - 4.95%
-   6. State Bank of India (Financial) - 4.46%
-   7. Maruti Suzuki India Ltd (Consumer Discretionary) - 4.15%
-   8. HCL Technologies Ltd (Technology) - 3.38%
-   9. SBI Life Insurance Company Ltd (Financial) - 2.78%
-  10. Reliance Industries Ltd (Energy & Utilities) - 2.56%
+   1. ICICI Bank Ltd (Financial) - 10.2%
+   2. HDFC Bank Ltd (Financial) - 8.62%
+   3. Axis Bank Ltd (Financial) - 5.86%
+   4. Kotak Mahindra Bank Ltd (Financial) - 5.31%
+   5. State Bank of India (Financial) - 4.84%
+   6. Bharti Airtel Ltd (Technology) - 4.83%
+   7. Maruti Suzuki India Ltd (Consumer Discretionary) - 4.53%
+   8. HCL Technologies Ltd (Technology) - 3.04%
+   9. SBI Life Insurance Company Ltd (Financial) - 2.84%
+  10. Reliance Industries Ltd (Energy & Utilities) - 2.73%
 
 FUND MANAGER DETAILS
 ----------------------------------------
