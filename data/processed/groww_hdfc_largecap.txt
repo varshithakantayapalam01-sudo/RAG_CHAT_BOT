@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
 Scheme: HDFC Large Cap Fund – Direct Growth
 Category: Large-Cap
-Downloaded: 2026-12-11T21:37:24.434623+00:00
+Downloaded: 2026-12-12T20:18:46.361302+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -53,40 +53,40 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: -0.65%
-  return1w: -0.04%
-  return1m: 2.03%
-  return3m: 6.22%
-  return6m: 10.94%
-  return9m: 6.19%
-  return1y: 2.01%
-  return2y: 4.95%
-  return3y: 27.27%
-  return4y: 57.15%
-  return5y: 76.32%
-  return7y: 153.75%
-  return10y: 247.98%
-  return_since_created: 461.83%
-  cat_return3m: 7.35%
-  cat_return6m: 10.79%
-  cat_return1y: 3.98%
-  cat_return3y: 33.55%
-  cat_return5y: 63.58%
-  cat_return10y: 248.35%
-  cat_return_since_launch: 200.05%
+  return1d: 1.08%
+  return1w: 1.02%
+  return1m: 2.38%
+  return3m: 7.57%
+  return6m: 12.13%
+  return9m: 9.3%
+  return1y: 2.65%
+  return2y: 6.07%
+  return3y: 28.25%
+  return4y: 58.85%
+  return5y: 78.22%
+  return7y: 155.4%
+  return10y: 251.73%
+  return_since_created: 467.89%
+  cat_return3m: 8.46%
+  cat_return6m: 12.03%
+  cat_return1y: 4.09%
+  cat_return3y: 33.94%
+  cat_return5y: 64.73%
+  cat_return10y: 251.01%
+  cat_return_since_launch: 202.18%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 81.6%
-  return6m: 23.89%
-  return9m: 21.02%
-  return1y: 12.75%
-  return2y: 6.64%
-  return3y: 5.2%
-  return4y: 8.65%
-  return5y: 10.44%
-  return10y: 13.07%
-  return_since_created: 13.2%
+  return3m: 96.89%
+  return6m: 29.25%
+  return9m: 24.42%
+  return1y: 15.15%
+  return2y: 7.76%
+  return3y: 5.94%
+  return4y: 9.19%
+  return5y: 10.87%
+  return10y: 13.27%
+  return_since_created: 13.33%
 
 TOP HOLDINGS
 ----------------------------------------

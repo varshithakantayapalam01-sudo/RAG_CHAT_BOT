@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
 Scheme: HDFC ELSS Tax Saver Fund – Direct Plan Growth
 Category: ELSS (Tax Saving)
-Downloaded: 2026-12-11T21:37:24.434623+00:00
+Downloaded: 2026-12-12T20:18:46.361302+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -53,40 +53,40 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: -0.81%
-  return1w: 0.66%
-  return1m: 3.73%
-  return3m: 8.68%
-  return6m: 12.27%
-  return9m: 7.85%
-  return1y: 1.96%
-  return2y: 8.47%
-  return3y: 40.59%
-  return4y: 79.45%
-  return5y: 103.38%
-  return7y: 204.32%
-  return10y: 274.36%
-  return_since_created: 547.21%
-  cat_return3m: 5.18%
-  cat_return6m: 10.54%
-  cat_return1y: 6.53%
-  cat_return3y: 37.93%
-  cat_return5y: 77.96%
-  cat_return10y: 300.73%
-  cat_return_since_launch: 382.6%
+  return1d: 0.69%
+  return1w: 0.94%
+  return1m: 3.44%
+  return3m: 9.86%
+  return6m: 13.04%
+  return9m: 10.31%
+  return1y: 2.16%
+  return2y: 9.29%
+  return3y: 41.52%
+  return4y: 80.69%
+  return5y: 104.79%
+  return7y: 205.22%
+  return10y: 276.95%
+  return_since_created: 551.68%
+  cat_return3m: 6.02%
+  cat_return6m: 11.65%
+  cat_return1y: 6.54%
+  cat_return3y: 38.17%
+  cat_return5y: 78.92%
+  cat_return10y: 302.98%
+  cat_return_since_launch: 385.28%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 99.81%
-  return6m: 32.88%
-  return9m: 26.12%
-  return1y: 15.73%
-  return2y: 7.8%
-  return3y: 7.39%
-  return4y: 11.99%
-  return5y: 13.99%
-  return10y: 15.3%
-  return_since_created: 14.63%
+  return3m: 108.82%
+  return6m: 36.29%
+  return9m: 28.26%
+  return1y: 17.25%
+  return2y: 8.51%
+  return3y: 7.86%
+  return4y: 12.33%
+  return5y: 14.26%
+  return10y: 15.42%
+  return_since_created: 14.72%
 
 TOP HOLDINGS
 ----------------------------------------

@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
 Scheme: HDFC Mid-Cap Fund – Direct Growth
 Category: Mid-Cap
-Downloaded: 2026-12-11T21:37:24.434623+00:00
+Downloaded: 2026-12-12T20:18:46.361302+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -53,40 +53,40 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: -0.9%
-  return1w: 0.71%
-  return1m: 2.52%
-  return3m: 0.51%
-  return6m: 6.55%
-  return9m: 8.49%
-  return1y: 5.28%
-  return2y: 9.17%
-  return3y: 48.71%
-  return4y: 106.66%
-  return5y: 134.22%
-  return7y: 322.41%
-  return10y: 416.34%
-  return_since_created: 1138.45%
-  cat_return3m: 0.26%
-  cat_return6m: 7.08%
-  cat_return1y: 8.76%
-  cat_return3y: 48.02%
-  cat_return5y: 103.41%
-  cat_return10y: 392.86%
-  cat_return_since_launch: 349.41%
+  return1d: 0.23%
+  return1w: 0.76%
+  return1m: 1.65%
+  return3m: 1.19%
+  return6m: 7.63%
+  return9m: 9.74%
+  return1y: 5.29%
+  return2y: 9.29%
+  return3y: 48.17%
+  return4y: 107.13%
+  return5y: 134.76%
+  return7y: 321.67%
+  return10y: 417.52%
+  return_since_created: 1141.29%
+  cat_return3m: 0.67%
+  cat_return6m: 8.13%
+  cat_return1y: 8.06%
+  cat_return3y: 47.2%
+  cat_return5y: 103.67%
+  cat_return10y: 393.4%
+  cat_return_since_launch: 349.97%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 45.81%
-  return6m: 8.75%
-  return9m: 12.7%
-  return1y: 9.69%
-  return2y: 9.09%
-  return3y: 8.95%
-  return4y: 14.36%
-  return5y: 17.12%
-  return10y: 19.23%
-  return_since_created: 19.26%
+  return3m: 47.46%
+  return6m: 9.7%
+  return9m: 13.31%
+  return1y: 10.15%
+  return2y: 9.31%
+  return3y: 9.1%
+  return4y: 14.47%
+  return5y: 17.2%
+  return10y: 19.27%
+  return_since_created: 19.28%
 
 TOP HOLDINGS
 ----------------------------------------
