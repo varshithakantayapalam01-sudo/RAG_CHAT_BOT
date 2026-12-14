@@ -13,8 +13,8 @@
   "isin": "INF179K01YV8",
   "description": "The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies.",
   "nav": {
-    "current_nav": 1300.145,
-    "nav_date": "11-Dec-2026"
+    "current_nav": 1302.04,
+    "nav_date": "14-Dec-2026"
   },
   "expense_ratio": "1.0",
   "exit_load": "Exit load of 1% if redeemed within 1 year",
@@ -290,9 +290,9 @@
   "stats": [
     {
       "type": "FUND_RETURN",
-      "stat_1y": 2.65,
-      "stat_3y": 8.64,
-      "stat_5y": 12.24,
+      "stat_1y": 2.12,
+      "stat_3y": 8.29,
+      "stat_5y": 12.41,
       "stat_all": 13.08,
       "title": "Fund Returns"
     },

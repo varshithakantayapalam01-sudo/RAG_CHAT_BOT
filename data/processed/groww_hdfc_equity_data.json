@@ -13,8 +13,8 @@
   "isin": "INF179K01UT0",
   "description": "The scheme seeks to generate capital appreciation / income from a portfolio, predominantly invested in equity & equity related instruments.",
   "nav": {
-    "current_nav": 2472.978,
-    "nav_date": "11-Dec-2026"
+    "current_nav": 2476.449,
+    "nav_date": "14-Dec-2026"
   },
   "expense_ratio": "0.74",
   "exit_load": "Exit load of 1% if redeemed within 1 year\r\n",
@@ -71,7 +71,7 @@
       "risk": "Very High",
       "return_since_created": 16.41,
       "cat_return3m": 5.21,
-      "cat_return6m": 11.77,
+      "cat_return6m": 11.76,
       "cat_return1y": 7.15,
       "cat_return3y": 11.36,
       "cat_return5y": 11.9,
@@ -290,9 +290,9 @@
   "stats": [
     {
       "type": "FUND_RETURN",
-      "stat_1y": 9.37,
-      "stat_3y": 15.95,
-      "stat_5y": 18.44,
+      "stat_1y": 8.91,
+      "stat_3y": 15.65,
+      "stat_5y": 18.57,
       "stat_all": 14.13,
       "title": "Fund Returns"
     },
@@ -306,8 +306,8 @@
     },
     {
       "type": "RANK_WITHIN_CATEGORY",
-      "stat_1y": 24,
-      "stat_3y": 7,
+      "stat_1y": 25,
+      "stat_3y": 8,
       "stat_5y": 1,
       "stat_all": null,
       "title": "Rank Within Category"

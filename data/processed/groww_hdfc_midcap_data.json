@@ -13,8 +13,8 @@
   "isin": "INF179K01XQ0",
   "description": "The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies.",
   "nav": {
-    "current_nav": 233.351,
-    "nav_date": "11-Dec-2026"
+    "current_nav": 234.191,
+    "nav_date": "14-Dec-2026"
   },
   "expense_ratio": "0.73",
   "exit_load": "Exit load of 1% if redeemed within 1 year.",
@@ -290,9 +290,9 @@
   "stats": [
     {
       "type": "FUND_RETURN",
-      "stat_1y": 5.29,
-      "stat_3y": 13.99,
-      "stat_5y": 18.59,
+      "stat_1y": 4.8,
+      "stat_3y": 13.55,
+      "stat_5y": 18.8,
       "stat_all": 19.3,
       "title": "Fund Returns"
     },

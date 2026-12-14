@@ -13,8 +13,8 @@
   "isin": "INF179K01YS4",
   "description": "The scheme seeks to generate capital appreciation / income from a portfolio, comprising predominantly of equity & equity related instruments.",
   "nav": {
-    "current_nav": 1605.834,
-    "nav_date": "11-Dec-2026"
+    "current_nav": 1606.144,
+    "nav_date": "14-Dec-2026"
   },
   "expense_ratio": "1.18",
   "exit_load": "Nil",
@@ -286,9 +286,9 @@
   "stats": [
     {
       "type": "FUND_RETURN",
-      "stat_1y": 2.16,
-      "stat_3y": 12.26,
-      "stat_5y": 15.4,
+      "stat_1y": 1.62,
+      "stat_3y": 11.91,
+      "stat_5y": 15.54,
       "stat_all": 12.03,
       "title": "Fund Returns"
     },

@@ -13,8 +13,8 @@
   "isin": "INF179K01VK7",
   "description": "The scheme seeks to generate long term capital appreciation/income by investing in equity & equity related instruments of up to 30 companies.",
   "nav": {
-    "current_nav": 291.966,
-    "nav_date": "11-Dec-2026"
+    "current_nav": 292.439,
+    "nav_date": "14-Dec-2026"
   },
   "expense_ratio": "0.82",
   "exit_load": "Exit load of 1% if redeemed within 1 year",
@@ -70,9 +70,9 @@
       "risk_rating": null,
       "risk": "Very High",
       "return_since_created": 15.25,
-      "cat_return3m": 6.24,
-      "cat_return6m": 14.01,
-      "cat_return1y": 9.13,
+      "cat_return3m": 6.23,
+      "cat_return6m": 14,
+      "cat_return1y": 9.11,
       "cat_return3y": 12.51,
       "cat_return5y": 12.46,
       "cat_return10y": 15.17,
@@ -290,9 +290,9 @@
   "stats": [
     {
       "type": "FUND_RETURN",
-      "stat_1y": 8.02,
-      "stat_3y": 15.56,
-      "stat_5y": 18.88,
+      "stat_1y": 7.68,
+      "stat_3y": 15.29,
+      "stat_5y": 19.05,
       "stat_all": 11.42,
       "title": "Fund Returns"
     },
@@ -306,7 +306,7 @@
     },
     {
       "type": "RANK_WITHIN_CATEGORY",
-      "stat_1y": 13,
+      "stat_1y": 14,
       "stat_3y": 3,
       "stat_5y": 1,
       "stat_all": null,
