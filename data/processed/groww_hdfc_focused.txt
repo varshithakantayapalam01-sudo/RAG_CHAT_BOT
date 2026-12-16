@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth
 Scheme: HDFC Focused Fund – Direct Growth
 Category: Focused / Flexi-Cap
-Downloaded: 2026-12-16T00:51:55.507109+00:00
+Downloaded: 2026-12-16T15:44:52.019972+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -67,13 +67,13 @@ LUMPSUM RETURNS
   return7y: 259.45%
   return10y: 349.79%
   return_since_created: 627.74%
-  cat_return3m: 8.26%
-  cat_return6m: 9.77%
-  cat_return1y: 7.75%
-  cat_return3y: 39.49%
-  cat_return5y: 81.08%
-  cat_return10y: 312.31%
-  cat_return_since_launch: 276.82%
+  cat_return3m: 8.31%
+  cat_return6m: 9.73%
+  cat_return1y: 7.74%
+  cat_return3y: 39.46%
+  cat_return5y: 81.1%
+  cat_return10y: 312.29%
+  cat_return_since_launch: 276.77%
 
 SIP RETURNS (XIRR)
 ----------------------------------------

@@ -189,7 +189,7 @@
     "risk_rating": null,
     "risk": null,
     "return_since_created": 468.06,
-    "cat_return3m": 10.07,
+    "cat_return3m": 10.08,
     "cat_return6m": 8.24,
     "cat_return1y": 3.36,
     "cat_return3y": 31.14,
@@ -306,7 +306,7 @@
     },
     {
       "type": "RANK_WITHIN_CATEGORY",
-      "stat_1y": 59,
+      "stat_1y": 58,
       "stat_3y": 55,
       "stat_5y": 9,
       "stat_all": null,
