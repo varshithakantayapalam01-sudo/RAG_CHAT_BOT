@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
 Scheme: HDFC Equity Fund – Direct Growth
 Category: Multi-Cap / Flexi-Cap
-Downloaded: 2026-12-14T21:53:34.759636+00:00
+Downloaded: 2026-12-16T00:51:55.507109+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -25,12 +25,12 @@ DESCRIPTION
 
 NAV DETAILS
 ----------------------------------------
-  Current NAV:      2476.449
-  NAV Date:         14-Dec-2026
+  Current NAV:      2478.868
+  NAV Date:         15-Dec-2026
 
 COSTS & FEES
 ----------------------------------------
-  Expense Ratio:    0.74
+  Expense Ratio:    0.73
   Exit Load:        Exit load of 1% if redeemed within 1 year
 
   Stamp Duty:       0.005% (from July 1st, 2020)
@@ -54,40 +54,40 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: 0.93%
-  return1w: 1.39%
-  return1m: 4.64%
-  return3m: 10.32%
-  return6m: 16.87%
-  return9m: 15.8%
-  return1y: 9.37%
-  return2y: 18.7%
-  return3y: 55.94%
-  return4y: 96.16%
-  return5y: 133.27%
-  return7y: 260.28%
-  return10y: 388.46%
-  return_since_created: 733%
-  cat_return3m: 5.39%
-  cat_return6m: 12.47%
-  cat_return1y: 8.14%
-  cat_return3y: 40.63%
-  cat_return5y: 77.88%
-  cat_return10y: 294.02%
-  cat_return_since_launch: 192.38%
+  return1d: 0.1%
+  return1w: 0.88%
+  return1m: 4.87%
+  return3m: 12.28%
+  return6m: 13.83%
+  return9m: 19.99%
+  return1y: 9.27%
+  return2y: 18.77%
+  return3y: 53.54%
+  return4y: 96.46%
+  return5y: 136.27%
+  return7y: 252.21%
+  return10y: 397.54%
+  return_since_created: 734.98%
+  cat_return3m: 7.32%
+  cat_return6m: 8.67%
+  cat_return1y: 7.28%
+  cat_return3y: 38.11%
+  cat_return5y: 79.33%
+  cat_return10y: 301.03%
+  cat_return_since_launch: 192.25%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 124.92%
-  return6m: 44.74%
-  return9m: 36.63%
-  return1y: 24.96%
-  return2y: 14.37%
-  return3y: 12.73%
-  return4y: 16.19%
-  return5y: 17.61%
-  return10y: 18.45%
-  return_since_created: 17.33%
+  return3m: 113.45%
+  return6m: 43.78%
+  return9m: 36.26%
+  return1y: 24.95%
+  return2y: 14.47%
+  return3y: 12.81%
+  return4y: 16.23%
+  return5y: 17.64%
+  return10y: 18.46%
+  return_since_created: 17.34%
 
 TOP HOLDINGS
 ----------------------------------------

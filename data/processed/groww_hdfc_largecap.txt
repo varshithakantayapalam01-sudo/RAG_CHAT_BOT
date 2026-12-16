@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
 Scheme: HDFC Large Cap Fund – Direct Growth
 Category: Large-Cap
-Downloaded: 2026-12-14T21:53:34.759636+00:00
+Downloaded: 2026-12-16T00:51:55.507109+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -25,12 +25,12 @@ DESCRIPTION
 
 NAV DETAILS
 ----------------------------------------
-  Current NAV:      1302.04
-  NAV Date:         14-Dec-2026
+  Current NAV:      1300.544
+  NAV Date:         15-Dec-2026
 
 COSTS & FEES
 ----------------------------------------
-  Expense Ratio:    1.0
+  Expense Ratio:    0.99
   Exit Load:        Exit load of 1% if redeemed within 1 year
   Stamp Duty:       0.005% (from July 1st, 2020)
 
@@ -53,40 +53,40 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: 1.08%
-  return1w: 1.02%
-  return1m: 2.38%
-  return3m: 7.57%
-  return6m: 12.13%
-  return9m: 9.3%
-  return1y: 2.65%
-  return2y: 6.07%
-  return3y: 28.25%
-  return4y: 58.85%
-  return5y: 78.22%
-  return7y: 155.4%
-  return10y: 251.73%
-  return_since_created: 467.89%
-  cat_return3m: 8.46%
-  cat_return6m: 12.03%
-  cat_return1y: 4.09%
-  cat_return3y: 33.94%
-  cat_return5y: 64.73%
-  cat_return10y: 251.01%
-  cat_return_since_launch: 202.18%
+  return1d: -0.11%
+  return1w: 0.58%
+  return1m: 2.85%
+  return3m: 9.28%
+  return6m: 8.49%
+  return9m: 12.63%
+  return1y: 2.12%
+  return2y: 5.88%
+  return3y: 25.65%
+  return4y: 59.18%
+  return5y: 80.5%
+  return7y: 149.91%
+  return10y: 257.29%
+  return_since_created: 468.06%
+  cat_return3m: 10.07%
+  cat_return6m: 8.24%
+  cat_return1y: 3.36%
+  cat_return3y: 31.14%
+  cat_return5y: 66.9%
+  cat_return10y: 256.17%
+  cat_return_since_launch: 202.01%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 96.89%
-  return6m: 29.25%
-  return9m: 24.42%
-  return1y: 15.15%
-  return2y: 7.76%
-  return3y: 5.94%
-  return4y: 9.19%
-  return5y: 10.87%
-  return10y: 13.27%
-  return_since_created: 13.33%
+  return3m: 85.87%
+  return6m: 27.96%
+  return9m: 23.74%
+  return1y: 14.86%
+  return2y: 7.71%
+  return3y: 5.91%
+  return4y: 9.16%
+  return5y: 10.84%
+  return10y: 13.25%
+  return_since_created: 13.32%
 
 TOP HOLDINGS
 ----------------------------------------
