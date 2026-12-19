@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
 Scheme: HDFC Equity Fund – Direct Growth
 Category: Multi-Cap / Flexi-Cap
-Downloaded: 2026-12-18T10:54:18.427965+00:00
+Downloaded: 2026-12-19T10:25:55.867138+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -25,8 +25,8 @@ DESCRIPTION
 
 NAV DETAILS
 ----------------------------------------
-  Current NAV:      2465.44
-  NAV Date:         17-Dec-2026
+  Current NAV:      2471.649
+  NAV Date:         18-Dec-2026
 
 COSTS & FEES
 ----------------------------------------
@@ -54,27 +54,27 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: 0.2%
-  return1w: 0.63%
-  return1m: 3.64%
-  return3m: 10.72%
-  return6m: 12.61%
-  return9m: 17.58%
-  return1y: 9.75%
-  return2y: 19.11%
-  return3y: 52.71%
-  return4y: 97.29%
-  return5y: 140.13%
-  return7y: 248.36%
-  return10y: 396.03%
-  return_since_created: 730.46%
-  cat_return3m: 6.21%
-  cat_return6m: 7.25%
-  cat_return1y: 7.89%
-  cat_return3y: 37.5%
-  cat_return5y: 81.58%
-  cat_return10y: 300.18%
-  cat_return_since_launch: 191.13%
+  return1d: 0.25%
+  return1w: -0.05%
+  return1m: 4.46%
+  return3m: 10.21%
+  return6m: 12.27%
+  return9m: 16.63%
+  return1y: 10.09%
+  return2y: 20%
+  return3y: 53.36%
+  return4y: 97.79%
+  return5y: 140.74%
+  return7y: 249.79%
+  return10y: 397.28%
+  return_since_created: 732.55%
+  cat_return3m: 5.52%
+  cat_return6m: 7.13%
+  cat_return1y: 8.25%
+  cat_return3y: 37.84%
+  cat_return5y: 82.19%
+  cat_return10y: 301.43%
+  cat_return_since_launch: 189.4%
 
 SIP RETURNS (XIRR)
 ----------------------------------------

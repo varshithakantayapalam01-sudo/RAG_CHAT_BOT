@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
 Scheme: HDFC Mid-Cap Fund – Direct Growth
 Category: Mid-Cap
-Downloaded: 2026-12-18T10:54:18.427965+00:00
+Downloaded: 2026-12-19T10:25:55.867138+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -25,8 +25,8 @@ DESCRIPTION
 
 NAV DETAILS
 ----------------------------------------
-  Current NAV:      234.303
-  NAV Date:         17-Dec-2026
+  Current NAV:      235.822
+  NAV Date:         18-Dec-2026
 
 COSTS & FEES
 ----------------------------------------
@@ -53,27 +53,27 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: 0.32%
-  return1w: 0.64%
-  return1m: 1.63%
-  return3m: 2.09%
-  return6m: 4.47%
-  return9m: 13.62%
-  return1y: 5.54%
-  return2y: 10.4%
-  return3y: 45.81%
-  return4y: 108.9%
-  return5y: 144.07%
-  return7y: 318.4%
-  return10y: 429.85%
-  return_since_created: 1146.36%
-  cat_return3m: 2.07%
-  cat_return6m: 3.14%
-  cat_return1y: 8.35%
-  cat_return3y: 44.99%
-  cat_return5y: 109.96%
-  cat_return10y: 402.42%
-  cat_return_since_launch: 350.26%
+  return1d: 0.65%
+  return1w: 1.06%
+  return1m: 3.15%
+  return3m: 1.91%
+  return6m: 4.52%
+  return9m: 12.5%
+  return1y: 6.16%
+  return2y: 11.77%
+  return3y: 46.65%
+  return4y: 110.26%
+  return5y: 145.66%
+  return7y: 321.95%
+  return10y: 433.28%
+  return_since_created: 1154.44%
+  cat_return3m: 1.11%
+  cat_return6m: 3.19%
+  cat_return1y: 8.8%
+  cat_return3y: 45.5%
+  cat_return5y: 111.15%
+  cat_return10y: 405.21%
+  cat_return_since_launch: 352.8%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
