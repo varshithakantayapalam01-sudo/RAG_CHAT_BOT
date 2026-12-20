@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
 Scheme: HDFC Equity Fund – Direct Growth
 Category: Multi-Cap / Flexi-Cap
-Downloaded: 2026-12-19T10:25:55.867138+00:00
+Downloaded: 2026-12-20T10:31:46.659624+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -30,7 +30,7 @@ NAV DETAILS
 
 COSTS & FEES
 ----------------------------------------
-  Expense Ratio:    0.74
+  Expense Ratio:    0.73
   Exit Load:        Exit load of 1% if redeemed within 1 year
 
   Stamp Duty:       0.005% (from July 1st, 2020)
@@ -68,26 +68,26 @@ LUMPSUM RETURNS
   return7y: 249.79%
   return10y: 397.28%
   return_since_created: 732.55%
-  cat_return3m: 5.52%
-  cat_return6m: 7.13%
-  cat_return1y: 8.25%
-  cat_return3y: 37.84%
-  cat_return5y: 82.19%
-  cat_return10y: 301.43%
-  cat_return_since_launch: 189.4%
+  cat_return3m: 5.51%
+  cat_return6m: 7.14%
+  cat_return1y: 8.26%
+  cat_return3y: 37.86%
+  cat_return5y: 82.24%
+  cat_return10y: 301.55%
+  cat_return_since_launch: 189.41%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 98.2%
-  return6m: 39.71%
-  return9m: 33.79%
-  return1y: 23.36%
-  return2y: 13.8%
-  return3y: 12.38%
-  return4y: 15.9%
-  return5y: 17.38%
-  return10y: 18.34%
-  return_since_created: 17.26%
+  return3m: 99.17%
+  return6m: 40.57%
+  return9m: 34.38%
+  return1y: 23.82%
+  return2y: 14.03%
+  return3y: 12.53%
+  return4y: 16.01%
+  return5y: 17.46%
+  return10y: 18.38%
+  return_since_created: 17.28%
 
 TOP HOLDINGS
 ----------------------------------------

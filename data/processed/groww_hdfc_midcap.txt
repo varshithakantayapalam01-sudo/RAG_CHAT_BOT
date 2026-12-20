@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
 Scheme: HDFC Mid-Cap Fund – Direct Growth
 Category: Mid-Cap
-Downloaded: 2026-12-19T10:25:55.867138+00:00
+Downloaded: 2026-12-20T10:31:46.659624+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -77,16 +77,16 @@ LUMPSUM RETURNS
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 44.82%
-  return6m: 10.81%
-  return9m: 13.91%
-  return1y: 10.68%
-  return2y: 9.59%
-  return3y: 9.28%
-  return4y: 14.56%
-  return5y: 17.26%
-  return10y: 19.29%
-  return_since_created: 19.3%
+  return3m: 50.99%
+  return6m: 13.52%
+  return9m: 15.73%
+  return1y: 12.03%
+  return2y: 10.25%
+  return3y: 9.71%
+  return4y: 14.88%
+  return5y: 17.51%
+  return10y: 19.4%
+  return_since_created: 19.37%
 
 TOP HOLDINGS
 ----------------------------------------
