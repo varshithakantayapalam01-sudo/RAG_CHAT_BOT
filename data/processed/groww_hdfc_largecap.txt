@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
 Scheme: HDFC Large Cap Fund – Direct Growth
 Category: Large-Cap
-Downloaded: 2026-12-22T12:21:23.083848+00:00
+Downloaded: 2026-12-23T11:57:14.448142+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -25,8 +25,8 @@ DESCRIPTION
 
 NAV DETAILS
 ----------------------------------------
-  Current NAV:      1287.661
-  NAV Date:         21-Dec-2026
+  Current NAV:      1279.109
+  NAV Date:         22-Dec-2026
 
 COSTS & FEES
 ----------------------------------------
@@ -53,27 +53,27 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: -0.86%
-  return1w: -1.1%
-  return1m: -0.84%
-  return3m: 6.74%
-  return6m: 6.41%
-  return9m: 12.13%
-  return1y: 1.36%
-  return2y: 9.76%
-  return3y: 25.63%
-  return4y: 59.99%
-  return5y: 84.51%
-  return7y: 144.74%
-  return10y: 258.89%
-  return_since_created: 462.44%
-  cat_return3m: 6.97%
-  cat_return6m: 5.86%
-  cat_return1y: 2.28%
-  cat_return3y: 30.73%
-  cat_return5y: 69.72%
-  cat_return10y: 255.75%
-  cat_return_since_launch: 198.13%
+  return1d: -0.66%
+  return1w: -1.65%
+  return1m: -1.5%
+  return3m: 6.29%
+  return6m: 5.24%
+  return9m: 11.39%
+  return1y: 0.05%
+  return2y: 9.03%
+  return3y: 24.24%
+  return4y: 59.55%
+  return5y: 81.11%
+  return7y: 143.12%
+  return10y: 261.16%
+  return_since_created: 458.7%
+  cat_return3m: 6.83%
+  cat_return6m: 4.87%
+  cat_return1y: 1.05%
+  cat_return3y: 29.37%
+  cat_return5y: 66.92%
+  cat_return10y: 257.83%
+  cat_return_since_launch: 196.73%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
