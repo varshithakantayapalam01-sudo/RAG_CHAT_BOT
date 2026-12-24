@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
 Scheme: HDFC ELSS Tax Saver Fund – Direct Plan Growth
 Category: ELSS (Tax Saving)
-Downloaded: 2026-12-23T11:57:14.448142+00:00
+Downloaded: 2026-12-24T12:02:20.443800+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -25,8 +25,8 @@ DESCRIPTION
 
 NAV DETAILS
 ----------------------------------------
-  Current NAV:      1576.894
-  NAV Date:         22-Dec-2026
+  Current NAV:      1582.593
+  NAV Date:         23-Dec-2026
 
 COSTS & FEES
 ----------------------------------------
@@ -53,40 +53,40 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: -0.59%
-  return1w: -1.9%
-  return1m: -0.97%
-  return3m: 7.9%
-  return6m: 6.69%
-  return9m: 12.23%
-  return1y: 0.01%
-  return2y: 10.89%
-  return3y: 37.96%
-  return4y: 81.67%
-  return5y: 106.57%
-  return7y: 191.33%
-  return10y: 287.03%
-  return_since_created: 539.94%
-  cat_return3m: 4.72%
-  cat_return6m: 4.82%
-  cat_return1y: 3.86%
-  cat_return3y: 34.32%
-  cat_return5y: 81.4%
-  cat_return10y: 312.86%
-  cat_return_since_launch: 377.78%
+  return1d: 0.36%
+  return1w: -0.74%
+  return1m: 1.01%
+  return3m: 7.77%
+  return6m: 7.87%
+  return9m: 15.45%
+  return1y: 0.42%
+  return2y: 11%
+  return3y: 38.46%
+  return4y: 85.28%
+  return5y: 106.04%
+  return7y: 192.91%
+  return10y: 286.94%
+  return_since_created: 542.25%
+  cat_return3m: 4.57%
+  cat_return6m: 6.08%
+  cat_return1y: 4.24%
+  cat_return3y: 34.85%
+  cat_return5y: 80.78%
+  cat_return10y: 314.75%
+  cat_return_since_launch: 379.68%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 65.66%
-  return6m: 26.15%
-  return9m: 22.27%
-  return1y: 13.6%
-  return2y: 7.01%
-  return3y: 6.88%
-  return4y: 11.53%
-  return5y: 13.61%
-  return10y: 15.12%
-  return_since_created: 14.51%
+  return3m: 59.89%
+  return6m: 24.48%
+  return9m: 21.22%
+  return1y: 12.94%
+  return2y: 6.73%
+  return3y: 6.69%
+  return4y: 11.38%
+  return5y: 13.48%
+  return10y: 15.06%
+  return_since_created: 14.47%
 
 TOP HOLDINGS
 ----------------------------------------

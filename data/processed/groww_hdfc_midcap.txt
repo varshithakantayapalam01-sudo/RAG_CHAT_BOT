@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
 Scheme: HDFC Mid-Cap Fund – Direct Growth
 Category: Mid-Cap
-Downloaded: 2026-12-23T11:57:14.448142+00:00
+Downloaded: 2026-12-24T12:02:20.443800+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -25,8 +25,8 @@ DESCRIPTION
 
 NAV DETAILS
 ----------------------------------------
-  Current NAV:      231.66
-  NAV Date:         22-Dec-2026
+  Current NAV:      233.24
+  NAV Date:         23-Dec-2026
 
 COSTS & FEES
 ----------------------------------------
@@ -53,40 +53,40 @@ LOCK-IN PERIOD
 
 LUMPSUM RETURNS
 ----------------------------------------
-  return1d: -0.55%
-  return1w: -1.3%
-  return1m: -0.37%
-  return3m: 0.75%
-  return6m: 1.78%
-  return9m: 13.04%
-  return1y: 2.74%
-  return2y: 12.08%
-  return3y: 46.42%
-  return4y: 111.17%
-  return5y: 142.96%
-  return7y: 314.75%
-  return10y: 439.12%
-  return_since_created: 1132.3%
-  cat_return3m: -0.46%
-  cat_return6m: 0.37%
-  cat_return1y: 4.74%
-  cat_return3y: 44.06%
-  cat_return5y: 108.24%
-  cat_return10y: 409.09%
-  cat_return_since_launch: 344.39%
+  return1d: 0.68%
+  return1w: -0.14%
+  return1m: 0.82%
+  return3m: 0.94%
+  return6m: 2.91%
+  return9m: 17.43%
+  return1y: 3.72%
+  return2y: 12.67%
+  return3y: 47.42%
+  return4y: 119.19%
+  return5y: 141.7%
+  return7y: 317.58%
+  return10y: 444.28%
+  return_since_created: 1140.7%
+  cat_return3m: -0.58%
+  cat_return6m: 1.66%
+  cat_return1y: 5.25%
+  cat_return3y: 44.79%
+  cat_return5y: 107.26%
+  cat_return10y: 412.71%
+  cat_return_since_launch: 346.61%
 
 SIP RETURNS (XIRR)
 ----------------------------------------
-  return3m: 34.88%
-  return6m: 7.95%
-  return9m: 11.83%
-  return1y: 9.22%
-  return2y: 8.87%
-  return3y: 8.81%
-  return4y: 14.18%
-  return5y: 16.95%
+  return3m: 34.51%
+  return6m: 8.28%
+  return9m: 12.01%
+  return1y: 9.38%
+  return2y: 8.95%
+  return3y: 8.87%
+  return4y: 14.21%
+  return5y: 16.96%
   return10y: 19.15%
-  return_since_created: 19.2%
+  return_since_created: 19.21%
 
 TOP HOLDINGS
 ----------------------------------------
