@@ -1,7 +1,7 @@
 Source: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
 Scheme: HDFC Large Cap Fund – Direct Growth
 Category: Large-Cap
-Downloaded: 2026-12-25T11:54:17.385834+00:00
+Downloaded: 2026-12-26T11:24:01.342187+00:00
 ============================================================
 
 SCHEME INFORMATION
@@ -67,7 +67,7 @@ LUMPSUM RETURNS
   return7y: 143.48%
   return10y: 259.19%
   return_since_created: 455.78%
-  cat_return3m: 7.25%
+  cat_return3m: 7.26%
   cat_return6m: 4.75%
   cat_return1y: 0.48%
   cat_return3y: 28.58%
